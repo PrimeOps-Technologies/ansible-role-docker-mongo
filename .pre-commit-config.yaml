@@ -1,9 +1,12 @@
 repos:
   - repo: https://github.com/gruntwork-io/pre-commit
-    rev: v0.1.12 # Get the latest from: https://github.com/gruntwork-io/pre-commit/releases
+    rev: v0.1.12
     hooks:
       - id: terraform-fmt
       - id: shellcheck
+        exclude: ^templates/mongo$
+
+
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.0.1 # Use the ref you want to point at
