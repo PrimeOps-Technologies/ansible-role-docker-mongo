@@ -1,0 +1,30 @@
+galaxy_info:
+  author: Manoj
+  description: An Ansible role that installs Docker and runs MongoDB using Docker containers.
+  company: primeops-technologies
+
+  license: MIT
+
+  min_ansible_version: 2.9
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - bionic
+    - name: Debian
+      versions:
+        - buster
+        - bullseye
+
+  galaxy_tags:
+    - mongodb
+    - docker
+    - database
+    - nosql
+    - container
+    - ubuntu
+    - debian
+    - devops
+
+dependencies: []

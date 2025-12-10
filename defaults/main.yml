@@ -1,0 +1,19 @@
+---
+mongodb_version: "latest"
+mongodb_cluster_name: mongo
+mongodb_bind_ip: 0.0.0.0
+mongodb_bind_port: 27017
+
+mongodb_user: mongodb
+mongodb_group: mongodb
+
+mount_path: "/data"
+mongodb_opt_dir: "/opt/{{ mongodb_cluster_name }}"
+mongodb_data_dir: "{{ mount_path }}/{{ mongodb_cluster_name }}"
+
+MONGO_INITDB_DATABASE: test
+MONGO_INITDB_ROOT_PASSWORD: LzSpJLgoGbQjwJC
+MONGODB_USER: app
+MONGODB_PASSWORD: 1234
+MONGODB_DATABASE: test
+
