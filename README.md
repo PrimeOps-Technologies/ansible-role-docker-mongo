@@ -1,4 +1,4 @@
-# 🚀 Ansible Role — Nginx + PHP 7.4
+# 🚀 Ansible Role — mongo
 
 [![PrimeOps-Technologies](https://img.shields.io/badge/Made%20By-PrimeOps-blue?style=flat-square&logo=ansible)](https://primeops.co.in)
 [![Ansible](https://img.shields.io/badge/Ansible-2.9%2B-green.svg?logo=ansible)](#)
